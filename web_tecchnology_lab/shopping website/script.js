@@ -1,20 +1,20 @@
 const PRODUCTS = [
-  { id: 1, name: "Wireless Headphones", cat: "Electronics", price: 1999, old: 3499, rating: 4.5, reviews: 1280, color: "#5b3df5" },
-  { id: 2, name: "Smart Watch Series X", cat: "Electronics", price: 3499, old: 5999, rating: 4.3, reviews: 860, color: "#7f6bff" },
-  { id: 3, name: "Bluetooth Speaker", cat: "Electronics", price: 1299, old: 2199, rating: 4.4, reviews: 640, color: "#4429d1" },
-  { id: 4, name: "Portable Power Bank", cat: "Electronics", price: 999, old: 1599, rating: 4.2, reviews: 2100, color: "#6d5bf0" },
-  { id: 5, name: "Classic Denim Jacket", cat: "Fashion", price: 1799, old: 2999, rating: 4.1, reviews: 420, color: "#ff7a59" },
-  { id: 6, name: "Running Sneakers", cat: "Fashion", price: 2299, old: 3999, rating: 4.6, reviews: 970, color: "#f0653f" },
-  { id: 7, name: "Cotton Casual Shirt", cat: "Fashion", price: 699, old: 1299, rating: 4.0, reviews: 530, color: "#ffa07f" },
-  { id: 8, name: "Leather Backpack", cat: "Fashion", price: 1499, old: 2499, rating: 4.4, reviews: 310, color: "#e8590c" },
-  { id: 9, name: "Ceramic Dinner Set", cat: "Home", price: 1899, old: 2999, rating: 4.5, reviews: 280, color: "#14b8a6" },
-  { id: 10, name: "Memory Foam Pillow", cat: "Home", price: 799, old: 1399, rating: 4.3, reviews: 760, color: "#0d9488" },
-  { id: 11, name: "LED Table Lamp", cat: "Home", price: 599, old: 999, rating: 4.2, reviews: 450, color: "#2dd4bf" },
-  { id: 12, name: "Aroma Candle Set", cat: "Home", price: 499, old: 899, rating: 4.6, reviews: 390, color: "#0f766e" },
-  { id: 13, name: "Vitamin C Face Serum", cat: "Beauty", price: 649, old: 1099, rating: 4.4, reviews: 1500, color: "#ec4899" },
-  { id: 14, name: "Matte Lipstick Combo", cat: "Beauty", price: 449, old: 799, rating: 4.1, reviews: 890, color: "#db2777" },
-  { id: 15, name: "Herbal Shampoo", cat: "Beauty", price: 349, old: 599, rating: 4.3, reviews: 1120, color: "#f472b6" },
-  { id: 16, name: "Sunscreen SPF 50", cat: "Beauty", price: 399, old: 699, rating: 4.5, reviews: 1340, color: "#be185d" }
+  { id: 1, name: "Wireless Headphones", cat: "Electronics", price: 1999, old: 3499, rating: 4.5, reviews: 1280, color: "#5b3df5", img: "images/headfone.png" },
+  { id: 2, name: "Smart Watch Series X", cat: "Electronics", price: 3499, old: 5999, rating: 4.3, reviews: 860, color: "#7f6bff" , img: "images/watch.png"  },
+  { id: 3, name: "Bluetooth Speaker", cat: "Electronics", price: 1299, old: 2199, rating: 4.4, reviews: 640, color: "#4429d1" , img: "images/speaker.png" },
+  { id: 4, name: "Portable Power Bank", cat: "Electronics", price: 999, old: 1599, rating: 4.2, reviews: 2100, color: "#6d5bf0" , img: "images/powerbank.png"  },
+  { id: 5, name: "Classic Denim Jacket", cat: "Fashion", price: 1799, old: 2999, rating: 4.1, reviews: 420, color: "#ff7a59" , img: "images/denim.png" },
+  { id: 6, name: "Running Sneakers", cat: "Fashion", price: 2299, old: 3999, rating: 4.6, reviews: 970, color: "#f0653f", img: "images/sneakers.png" },
+  { id: 7, name: "Cotton Casual Shirt", cat: "Fashion", price: 699, old: 1299, rating: 4.0, reviews: 530, color: "#ffa07f" , img: "images/shirt.png" },
+  { id: 8, name: "Leather Backpack", cat: "Fashion", price: 1499, old: 2499, rating: 4.4, reviews: 310, color: "#e8590c" , img: "images/bag.png" },
+  { id: 9, name: "Ceramic Dinner Set", cat: "Home", price: 1899, old: 2999, rating: 4.5, reviews: 280, color: "#14b8a6", img: "images/dinner set.png" },
+  { id: 10, name: "Memory Foam Pillow", cat: "Home", price: 799, old: 1399, rating: 4.3, reviews: 760, color: "#0d9488" , img: "images/pillow.png" },
+  { id: 11, name: "LED Table Lamp", cat: "Home", price: 599, old: 999, rating: 4.2, reviews: 450, color: "#2dd4bf" , img: "images/lamp.png" },
+  { id: 12, name: "Aroma Candle Set", cat: "Home", price: 499, old: 899, rating: 4.6, reviews: 390, color: "#0f766e", img: "images/candles.png" },
+  { id: 13, name: "Vitamin C Face Serum", cat: "Beauty", price: 649, old: 1099, rating: 4.4, reviews: 1500, color: "#ec4899" , img: "images/serum.png" },
+  { id: 14, name: "Matte Lipstick Combo", cat: "Beauty", price: 449, old: 799, rating: 4.1, reviews: 890, color: "#db2777" , img: "images/lipstick.png"  },
+  { id: 15, name: "Herbal Shampoo", cat: "Beauty", price: 349, old: 599, rating: 4.3, reviews: 1120, color: "#f472b6" , img: "images/shampoo.png" },
+  { id: 16, name: "Sunscreen SPF 50", cat: "Beauty", price: 399, old: 699, rating: 4.5, reviews: 1340, color: "#be185d" , img: "images/sunscreen.png" }
 ];
 
 /* ---------- Cart storage ---------- */
@@ -57,7 +57,7 @@ function productCard(p) {
   const initials = p.name.split(" ").slice(0, 2).map(w => w[0]).join("");
   return `
     <div class="product-card">
-      <div class="product-img" style="background: linear-gradient(135deg, ${p.color}, ${p.color}aa);">${initials}</div>
+      <div class="product-img" style="background: linear-gradient(135deg, ${p.color}, ${p.color}aa);">${p.img ? `<img src="${p.img}" alt="${p.name}">` : initials}</div>
       <div class="product-body">
         <span class="product-cat">${p.cat}</span>
         <h3 class="product-name">${p.name}</h3>
@@ -171,7 +171,7 @@ function renderCart() {
     const initials = p.name.split(" ").slice(0, 2).map(w => w[0]).join("");
     return `
       <div class="cart-item">
-        <div class="cart-img" style="background: linear-gradient(135deg, ${p.color}, ${p.color}aa);">${initials}</div>
+        <div class="cart-img" style="background: linear-gradient(135deg, ${p.color}, ${p.color}aa);">${p.img ? `<img src="${p.img}" alt="${p.name}">` : initials}</div>
         <div class="cart-info">
           <h4>${p.name}</h4>
           <p>${p.cat} | ${formatPrice(p.price)} each</p>
@@ -236,10 +236,7 @@ function initCartPage() {
 
   document.getElementById("checkoutBtn").addEventListener("click", () => {
     if (getCart().length === 0) { showToast("Your cart is empty"); return; }
-    saveCart([]);
-    couponPercent = 0;
-    renderCart();
-    showToast("Order placed successfully. Thank you for shopping!");
+    window.location.href = "checkout.php" + (couponPercent ? "?coupon=SAVE10" : "");
   });
 
   renderCart();
@@ -251,7 +248,6 @@ function initContactForm() {
   if (!form) return;
 
   form.addEventListener("submit", e => {
-    e.preventDefault();
     const name = document.getElementById("name").value.trim();
     const email = document.getElementById("email").value.trim();
     const message = document.getElementById("message").value.trim();
@@ -262,10 +258,7 @@ function initContactForm() {
     setErr("emailErr", /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? "" : "Please enter a valid email.");
     setErr("messageErr", message.length < 10 ? "Message should be at least 10 characters." : "");
 
-    if (valid) {
-      form.reset();
-      showToast("Message sent. We will get back to you soon.");
-    }
+    if (!valid) e.preventDefault(); // valid forms go to process_contact.php
   });
 }
 
